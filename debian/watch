@@ -1,3 +1,3 @@
-version=3
+version=4
 https://metacpan.org/release/Crypt-PBKDF2 \
-    .*/Crypt-PBKDF2-v?(\d[\d.-]*)\.(?:tar(?:\.gz|\.bz2)?|tgz|zip)$
+    .*/Crypt-PBKDF2-v?@ANY_VERSION@@ARCHIVE_EXT@$

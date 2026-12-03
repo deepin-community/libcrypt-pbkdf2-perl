@@ -1,3 +1,52 @@
+libcrypt-pbkdf2-perl (0.261630-1~deb13u1) trixie; urgency=medium
+
+  * Rebuild for trixie
+  * Revert "Annotate test-only build dependencies with <!nocheck>."
+  * Revert "Remove «Priority: optional», which is the current default."
+  * Revert "Declare compliance with Debian Policy 4.7.4."
+
+ -- Salvatore Bonaccorso <carnil@debian.org>  Sat, 13 Jun 2026 09:43:05 +0200
+
+libcrypt-pbkdf2-perl (0.261630-1) unstable; urgency=medium
+
+  * Team upload.
+  * Import upstream version 0.261630.
+    - Change the default hash algorithm to HMAC-SHA256, and increase the
+      default number of iterations to 600,000 (CVE-2026-9641).
+    - Generate salts using Crypt::URandom instead of perl's builtin `rand()`
+      (CVE-2026-9638).
+    - Use a constant-time comparison in `validate` to avoid timing attacks
+      (CVE-2017-20240).
+    Closes: #1139867
+  * Update debian/upstream/metadata.
+  * Update years of upstream copyright.
+  * debian/control: update build/test/runtime dependencies.
+  * Declare compliance with Debian Policy 4.7.4.
+  * Remove «Priority: optional», which is the current default.
+  * Annotate test-only build dependencies with <!nocheck>.
+
+ -- gregor herrmann <gregoa@debian.org>  Sat, 13 Jun 2026 00:01:11 +0200
+
+libcrypt-pbkdf2-perl (0.161520-2) unstable; urgency=medium
+
+  [ Damyan Ivanov ]
+  * declare conformance with Policy 4.1.3 (no changes needed)
+
+  [ Salvatore Bonaccorso ]
+  * Update Vcs-* headers for switch to salsa.debian.org
+
+  [ gregor herrmann ]
+  * debian/watch: use uscan version 4.
+
+  [ Debian Janitor ]
+  * Remove constraints unnecessary since stretch:
+    + Build-Depends-Indep: Drop versioned constraint on libmoo-perl,
+      libtype-tiny-perl.
+    + libcrypt-pbkdf2-perl: Drop versioned constraint on libmoo-perl,
+      libtype-tiny-perl in Depends.
+
+ -- Jelmer Vernooĳ <jelmer@debian.org>  Sun, 12 Jun 2022 22:28:53 +0100
+
 libcrypt-pbkdf2-perl (0.161520-1) unstable; urgency=medium
 
   [ gregor herrmann ]
