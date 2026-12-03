@@ -4,7 +4,7 @@ Upstream-Contact: Andrew Rodland <arodland@cpan.org>
 Upstream-Name: Crypt-PBKDF2
 
 Files: *
-Copyright: 2013-2016, Andrew Rodland <arodland@cpan.org>
+Copyright: 2013-2026, Andrew Rodland <arodland@cpan.org>
 License: Artistic or GPL-1+
 
 Files: debian/*
